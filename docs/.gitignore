@@ -1,0 +1,19 @@
+# Ignorar núcleo do WordPress
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/xmlrpc.php
+/readme.html
+/license.txt
+
+# Ignorar configurações locais sensíveis
+wp-config.php
+
+# Ignorar uploads pesados e caches
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/upgrade/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
